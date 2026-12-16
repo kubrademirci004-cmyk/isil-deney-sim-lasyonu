@@ -1,9 +1,7 @@
 # Malzeme Laboratuvarı Isıl Deney Simülasyonu
 
-Bursa Teknik Üniversitesi Bilgisayar Mühendisliği Bölümü **Algoritmalar ve Programlama** dersi (2026-2027 Güz) proje ödevi kapsamında C dili ile geliştirilmiş konsol tabanlı ısıl deney simülasyonudur.
-
-Program, bir malzeme mühendisinin laboratuvarda sekiz farklı malzeme üzerinde dokuz temel ısıl deneyi yürütmesini taklit eder. Tüm hesaplamalar SI birimleriyle yapılır ve sonuçlar her deney sonunda düzenli bir **Deney Tutanağı** biçiminde ekrana yazdırılır.
-
+ Bu proje ,BTÜ Bilgisayar Mühendisliği Algoritmalar ve Programlama dersi için iki kişi olarak C diliyle geliştirdiğimiz konsol tabanlı ısıl deney simülasyonudur.
+ 
 ## Özellikler
 
 - Program açılışında mühendis adı ve laboratuvar sicil numarası alınır, her deney tutanağına eklenir.
@@ -57,34 +55,28 @@ make
 ./lab_sim
 ```
 
-Bellek sızıntısı ve taşma kontrolü (AddressSanitizer) ile derlemek için:
-
-```bash
-make asan
-./lab_sim_asan
-```
-
 ## Örnek Çıktı
 
 ```text
 ========== DENEY TUTANAĞI ==========
-Mühendis : Ad Soyad
-Sicil No : 12345
+Mühendis : Kübra Demirci
+Sicil No : 2436085901744033
 Deney 1  : Isı Miktarı
-Girdiler : m = 1.00 kg, ΔT = 10.00 °C
+Girdiler : m = 3.00 kg, ΔT = 14.00 °C
 ------------------------------------
-Alüminyum  : Q =    9000.00 J
-Bakır      : Q =    3850.00 J
-Demir      : Q =    4500.00 J
-Gümüş      : Q =    2350.00 J
-Altın      : Q =    1290.00 J
-Kurşun     : Q =    1280.00 J
-Titanyum   : Q =    5230.00 J
-Cam        : Q =    8400.00 J
+Alüminyum  : Q =   37800.00 J
+Bakır      : Q =   16170.00 J
+Demir       : Q =   18900.00 J
+Gümüş    : Q =    9870.00 J
+Altın      : Q =    5418.00 J
+Kurşun     : Q =    5376.00 J
+Titanyum    : Q =   21966.00 J
+Cam         : Q =   35280.00 J
 ------------------------------------
-En yüksek : Alüminyum (9000.00 J)
-En düşük  : Kurşun (1280.00 J)
+En yüksek : Alüminyum (37800.00 J)
+En düşük  : Kurşun (5376.00 J)
 Yorum     : Sıcaklık arttığı için cisim ısı aldı.
+
 ```
 
 ## Dosya Yapısı
@@ -93,7 +85,7 @@ Yorum     : Sıcaklık arttığı için cisim ısı aldı.
 - `Makefile` : Standart ve bellek denetimli derleme kuralları.
 - `README.md` : Proje açıklaması ve kullanım talimatları.
 
-## Hazırlayanlar (2 Kişilik Grup)
+## Hazırlayanlar 
 
 - **1. Üye:** Kübra Demirci(`24360859017`)
 - **2. Üye:** Sümeyra İlhan (`24360859085`)
